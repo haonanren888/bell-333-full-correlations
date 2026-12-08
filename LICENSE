@@ -1,0 +1,25 @@
+Licenses for the Bell facet catalogue and technical report
+
+Original report and research data
+
+The original technical report in paper/ and original research data in data/
+are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0). See LICENSES/CC-BY-4.0.txt. Credit haonanren and cite the version
+you used.
+
+Original verification code
+
+The original verification code in checks/ is licensed under the MIT License.
+See LICENSES/MIT.txt.
+
+Third-party material
+
+The grants above cover only rights that haonanren can license. Published
+expressions and other third-party material retain their source attributions and
+applicable rights. The literature crosswalk and verification documentation
+identify the sources.
+
+Version 1.0.0
+
+The same scope applies to the corresponding original materials in the archived
+version 1.0.0. The version DOI is https://doi.org/10.5281/zenodo.24965972.

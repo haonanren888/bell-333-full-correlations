@@ -32,4 +32,10 @@ The first command checks ranks, symmetry classes and orbit sizes. The full adjac
 
 ## Contributions and citation
 
-haonanren directed the project and made research and publication decisions. AI assistants developed code, ran calculations and cross-checks, and helped draft the report and documentation. AI assistants are not listed as authors. This release is a public technical report with companion data and code. It has not undergone journal peer review. See [CITATION.cff](CITATION.cff) for versioned citation metadata.
+haonanren directed the project and made research and publication decisions. AI assistants developed code, ran calculations and cross-checks, and helped draft the report and documentation. AI assistants are not listed as authors. This release is a public technical report with companion data and code. It has not undergone journal peer review.
+
+Cite the archived version as haonanren (2026), *Facet orbits of the three-party, three-setting full-correlation Bell polytope*, version 1.0.0, Zenodo. [Version DOI](https://doi.org/10.5281/zenodo.24965972) · [Citation metadata](CITATION.cff)
+
+## Licenses
+
+The original report and research data use CC BY 4.0. The original verification code uses MIT. Third-party expressions and other cited material retain their applicable rights and source attributions. [License scope and texts](LICENSE)
