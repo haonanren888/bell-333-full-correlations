@@ -1,0 +1,9 @@
+{
+  "orbit": 2,
+  "encoding": "Each triple (u,v,d) represents (sign(u)*sqrt(abs(u)) + i*sign(v)*sqrt(abs(v))) / sqrt(d).",
+  "phases": [
+    [[1,0,1],[0,1,1],[0,1,1]],
+    [[1,0,1],[1,-1,2],[-1,-1,2]],
+    [[1,0,1],[2,1,3],[2,-1,3]]
+  ]
+}

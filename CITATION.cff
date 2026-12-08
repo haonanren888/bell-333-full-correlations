@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the version of the report and data that you used."
+type: dataset
+title: "Facet orbits of the three-party, three-setting full-correlation Bell polytope"
+authors:
+  - family-names: "haonanren"
+version: "1.0.0"
+date-released: 2026-12-08
+url: "https://github.com/haonanren888/bell-333-full-correlations/releases/tag/v1.0.0"
+repository-code: "https://github.com/haonanren888/bell-333-full-correlations"
+keywords:
+  - Bell inequalities
+  - facet enumeration
+  - quantum correlations
+  - computational geometry

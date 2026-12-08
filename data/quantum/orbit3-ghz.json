@@ -1,0 +1,20 @@
+{
+  "orbit": 3,
+  "state": "GHZ+",
+  "convention": "E_xyz=Re(z_Ax*z_By*z_Cz)",
+  "phase_count": 9,
+  "half_tangent_denominator": 1000000000000000000000000000000,
+  "half_tangent_numerators": [
+    0,
+    2206395784051682755315470384933,
+    897426016166063457564427197159,
+    0,
+    9254345979905186073139711933018,
+    918709058353401937610746248488,
+    4694430630040982213952682828523,
+    3042839269416569632375260225251,
+    590189471051260390085044108827
+  ],
+  "stationary_maximum_not_claimed": true,
+  "generation": "95-digit refinement of the existing orbit-3 GHZ stationary point, followed by rationalization"
+}

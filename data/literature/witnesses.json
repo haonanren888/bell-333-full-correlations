@@ -1,0 +1,12540 @@
+[
+  {
+    "family": "BGP",
+    "label": "row01",
+    "source_line": 2,
+    "source_bound": 4,
+    "coeff_xyz": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0
+    ],
+    "gcd": 2,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 41,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "sym_2_lower",
+    "source_scenario": "(3,2,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row02",
+    "source_line": 3,
+    "source_bound": 4,
+    "coeff_xyz": [
+      3,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 22,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "sym_2_lower",
+    "source_scenario": "(3,2,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row03",
+    "source_line": 6,
+    "source_bound": 4,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 19,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,(3,2,2),2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row04",
+    "source_line": 7,
+    "source_bound": 4,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 37,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,(3,2,2),2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row05",
+    "source_line": 10,
+    "source_bound": 4,
+    "coeff_xyz": [
+      -2,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 2,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,(3,3,2),2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row06",
+    "source_line": 11,
+    "source_bound": 4,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 33,
+    "source_to_rep": {
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,(3,3,2),2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row07",
+    "source_line": 14,
+    "source_bound": 8,
+    "coeff_xyz": [
+      5,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      -1,
+      1,
+      -1,
+      0,
+      0,
+      1,
+      -1,
+      1,
+      -1,
+      0,
+      -1,
+      0,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ]
+    ],
+    "saturated": 42,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 39,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row08",
+    "source_line": 15,
+    "source_bound": 8,
+    "coeff_xyz": [
+      4,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      1,
+      1,
+      0,
+      1,
+      -2,
+      -1,
+      0,
+      -1,
+      1,
+      1,
+      0,
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "saturated": 38,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 16,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row09",
+    "source_line": 16,
+    "source_bound": 8,
+    "coeff_xyz": [
+      4,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      -2,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      -1,
+      1,
+      -1,
+      0,
+      1,
+      1,
+      -2,
+      1,
+      -1,
+      0,
+      -2,
+      0,
+      2
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "saturated": 48,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 277,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row10",
+    "source_line": 17,
+    "source_bound": 8,
+    "coeff_xyz": [
+      4,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      -1,
+      1,
+      1,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 263,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row11",
+    "source_line": 18,
+    "source_bound": 8,
+    "coeff_xyz": [
+      3,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      -2,
+      1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      2,
+      -2,
+      2,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 27,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row12",
+    "source_line": 19,
+    "source_bound": 8,
+    "coeff_xyz": [
+      3,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      -2,
+      1,
+      1,
+      0,
+      1,
+      -2,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      -2,
+      0,
+      1,
+      1,
+      -2,
+      1,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 38,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 360,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row13",
+    "source_line": 20,
+    "source_bound": 8,
+    "coeff_xyz": [
+      2,
+      2,
+      0,
+      2,
+      -1,
+      1,
+      0,
+      1,
+      1,
+      2,
+      -1,
+      1,
+      -1,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      -1,
+      -2
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 651,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row14",
+    "source_line": 21,
+    "source_bound": 12,
+    "coeff_xyz": [
+      6,
+      2,
+      0,
+      2,
+      -1,
+      1,
+      0,
+      1,
+      1,
+      2,
+      -1,
+      1,
+      -1,
+      2,
+      -1,
+      1,
+      -1,
+      -2,
+      0,
+      1,
+      1,
+      1,
+      -1,
+      -2,
+      1,
+      -2,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ]
+    ],
+    "saturated": 32,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 32,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row15",
+    "source_line": 22,
+    "source_bound": 12,
+    "coeff_xyz": [
+      6,
+      1,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      2,
+      -1,
+      2,
+      1,
+      1,
+      -1,
+      0,
+      -1,
+      2,
+      1,
+      0,
+      1,
+      -3
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        1
+      ]
+    ],
+    "saturated": 28,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 11,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row16",
+    "source_line": 23,
+    "source_bound": 12,
+    "coeff_xyz": [
+      6,
+      1,
+      1,
+      1,
+      -2,
+      1,
+      1,
+      1,
+      -2,
+      1,
+      -2,
+      1,
+      -2,
+      3,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      -2,
+      1,
+      1,
+      0,
+      -2,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "saturated": 34,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 573,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row17",
+    "source_line": 24,
+    "source_bound": 12,
+    "coeff_xyz": [
+      3,
+      3,
+      2,
+      3,
+      0,
+      -1,
+      2,
+      -1,
+      1,
+      3,
+      0,
+      -1,
+      0,
+      -3,
+      1,
+      -1,
+      1,
+      0,
+      2,
+      -1,
+      1,
+      -1,
+      1,
+      0,
+      1,
+      0,
+      -3
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "saturated": 31,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 1183,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row18",
+    "source_line": 25,
+    "source_bound": 16,
+    "coeff_xyz": [
+      9,
+      3,
+      2,
+      3,
+      -2,
+      -1,
+      2,
+      -1,
+      1,
+      3,
+      -2,
+      -1,
+      -2,
+      0,
+      2,
+      -1,
+      2,
+      -1,
+      2,
+      -1,
+      1,
+      -1,
+      2,
+      -1,
+      1,
+      -1,
+      -2
+    ],
+    "gcd": 1,
+    "local_max": 16,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 542,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row19",
+    "source_line": 26,
+    "source_bound": 16,
+    "coeff_xyz": [
+      6,
+      3,
+      3,
+      3,
+      -2,
+      1,
+      3,
+      1,
+      -2,
+      3,
+      -2,
+      1,
+      -2,
+      4,
+      -2,
+      1,
+      -2,
+      -1,
+      3,
+      1,
+      -2,
+      1,
+      -2,
+      -1,
+      -2,
+      -1,
+      3
+    ],
+    "gcd": 1,
+    "local_max": 16,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "saturated": 33,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 1142,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row20",
+    "source_line": 27,
+    "source_bound": 16,
+    "coeff_xyz": [
+      6,
+      3,
+      1,
+      3,
+      2,
+      1,
+      1,
+      1,
+      -2,
+      3,
+      2,
+      1,
+      2,
+      -5,
+      -3,
+      1,
+      -3,
+      2,
+      1,
+      1,
+      -2,
+      1,
+      -3,
+      2,
+      -2,
+      2,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 16,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 682,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row21",
+    "source_line": 28,
+    "source_bound": 16,
+    "coeff_xyz": [
+      6,
+      2,
+      0,
+      2,
+      1,
+      1,
+      0,
+      1,
+      -5,
+      2,
+      1,
+      1,
+      1,
+      -2,
+      1,
+      1,
+      1,
+      2,
+      0,
+      1,
+      -5,
+      1,
+      1,
+      2,
+      -5,
+      2,
+      3
+    ],
+    "gcd": 1,
+    "local_max": 16,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 1187,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row22",
+    "source_line": 29,
+    "source_bound": 20,
+    "coeff_xyz": [
+      11,
+      4,
+      1,
+      4,
+      -2,
+      -2,
+      1,
+      -2,
+      1,
+      4,
+      -2,
+      -2,
+      -2,
+      2,
+      2,
+      -2,
+      2,
+      -2,
+      1,
+      -2,
+      1,
+      -2,
+      2,
+      -2,
+      1,
+      -2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 20,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ]
+    ],
+    "saturated": 30,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 673,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row23",
+    "source_line": 30,
+    "source_bound": 20,
+    "coeff_xyz": [
+      8,
+      2,
+      2,
+      2,
+      1,
+      3,
+      2,
+      3,
+      -3,
+      2,
+      1,
+      3,
+      1,
+      -1,
+      -4,
+      3,
+      -4,
+      -1,
+      2,
+      3,
+      -3,
+      3,
+      -4,
+      -1,
+      -3,
+      -1,
+      4
+    ],
+    "gcd": 1,
+    "local_max": 20,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "saturated": 30,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 1185,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row24",
+    "source_line": 31,
+    "source_bound": 20,
+    "coeff_xyz": [
+      6,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      -6,
+      1,
+      2,
+      1,
+      2,
+      -3,
+      3,
+      1,
+      3,
+      2,
+      1,
+      1,
+      -6,
+      1,
+      3,
+      2,
+      -6,
+      2,
+      2
+    ],
+    "gcd": 1,
+    "local_max": 20,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 30,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 1191,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "sym_18",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row25",
+    "source_line": 32,
+    "source_bound": 4,
+    "coeff_xyz": [
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 9,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row26",
+    "source_line": 33,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      -2,
+      -1,
+      -1,
+      -2,
+      -1,
+      -1,
+      1,
+      0,
+      2,
+      1,
+      1,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      -1,
+      -1,
+      1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 44,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 149,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row27",
+    "source_line": 34,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -2,
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -3,
+      0,
+      -1,
+      1,
+      1,
+      2,
+      0,
+      1,
+      -1,
+      -2,
+      1,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      -1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 46,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 294,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row28",
+    "source_line": 35,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -2,
+      -1,
+      -2,
+      1,
+      -1,
+      -1,
+      -1,
+      2,
+      -2,
+      -1,
+      1,
+      -1,
+      2,
+      1,
+      1,
+      1,
+      -2,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 48,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 118,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row29",
+    "source_line": 36,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -1,
+      -1,
+      2,
+      0,
+      2,
+      2,
+      -2,
+      -1,
+      -1,
+      -1,
+      2,
+      -1,
+      -1,
+      -1,
+      -2,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      -1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 48,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 93,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row30",
+    "source_line": 37,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -2,
+      1,
+      -2,
+      0,
+      0,
+      -1,
+      1,
+      2,
+      1,
+      1,
+      -2,
+      0,
+      -1,
+      -1,
+      -2,
+      2,
+      0,
+      0,
+      1,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 42,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 378,
+    "source_to_rep": {
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "settings": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row31",
+    "source_line": 38,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -1,
+      -2,
+      1,
+      0,
+      -1,
+      -1,
+      -2,
+      1,
+      -1,
+      -1,
+      1,
+      0,
+      -1,
+      2,
+      1,
+      -1,
+      -2,
+      1,
+      2,
+      1,
+      -1,
+      -1,
+      1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 46,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 262,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row32",
+    "source_line": 39,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -5,
+      -1,
+      0,
+      -2,
+      -2,
+      -2,
+      -1,
+      -1,
+      2,
+      -2,
+      -2,
+      -2,
+      2,
+      2,
+      2,
+      -2,
+      2,
+      0,
+      -1,
+      -1,
+      2,
+      -2,
+      2,
+      0,
+      1,
+      1,
+      -2
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 690,
+    "source_to_rep": {
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "BGP",
+    "label": "row33",
+    "source_line": 40,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -4,
+      -1,
+      -1,
+      -1,
+      1,
+      -4,
+      -1,
+      0,
+      -1,
+      -2,
+      2,
+      4,
+      -4,
+      -1,
+      1,
+      0,
+      -1,
+      1,
+      -2,
+      1,
+      -1,
+      1,
+      -2,
+      1,
+      1,
+      1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 792,
+    "source_to_rep": {
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    },
+    "bgp_group": "supp_13",
+    "source_scenario": "(3,3,2)"
+  },
+  {
+    "family": "WZ_print",
+    "label": "H05",
+    "source_line": 263,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -5,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      1,
+      -1,
+      1,
+      0,
+      0,
+      -1,
+      1,
+      -1,
+      1,
+      0,
+      1,
+      0,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 42,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 39,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H06",
+    "source_line": 268,
+    "source_bound": 4,
+    "coeff_xyz": [
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 9,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H10",
+    "source_line": 271,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 9,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H12",
+    "source_line": 274,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      -2,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 35,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H15",
+    "source_line": 277,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -2,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      -1,
+      -1,
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 36,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H18",
+    "source_line": 280,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      -2,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 21,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H19",
+    "source_line": 283,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      -2,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 18,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H20",
+    "source_line": 286,
+    "source_bound": 6,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 6,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 26,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H21",
+    "source_line": 290,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      2,
+      -1,
+      0,
+      1,
+      1,
+      -1,
+      -1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 3,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H22",
+    "source_line": 294,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      -1,
+      2,
+      1,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      -1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 38,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 16,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H23",
+    "source_line": 298,
+    "source_bound": 6,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 6,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 38,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H24",
+    "source_line": 302,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -2,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      -1,
+      -1,
+      1,
+      2,
+      -1,
+      2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 34,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 13,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H25",
+    "source_line": 306,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -2,
+      2,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      1,
+      0,
+      -1,
+      2,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 34,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 10,
+    "source_to_rep": {
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H26",
+    "source_line": 309,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      2,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      2,
+      -2,
+      2,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 27,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H27",
+    "source_line": 312,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      -2,
+      1,
+      -1,
+      1,
+      -2,
+      1,
+      -1,
+      1,
+      2,
+      -1,
+      0,
+      -1,
+      0,
+      2,
+      0,
+      -1,
+      0,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 12,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H28",
+    "source_line": 316,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -2,
+      1,
+      0,
+      1,
+      3,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 38,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 25,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H29",
+    "source_line": 319,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -2,
+      3,
+      0,
+      1,
+      1,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      2,
+      2
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 38,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 8,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H30",
+    "source_line": 323,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      1,
+      -1,
+      -1,
+      0,
+      -2,
+      -2,
+      2,
+      -1,
+      -1,
+      -2,
+      -1,
+      1,
+      0,
+      2,
+      -1,
+      1,
+      1,
+      -2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 42,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 4,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H31",
+    "source_line": 327,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      -2,
+      -1,
+      1,
+      0,
+      1,
+      -2,
+      1,
+      0,
+      -3,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 38,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 6,
+    "source_to_rep": {
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H32",
+    "source_line": 331,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      -2,
+      -1,
+      0,
+      0,
+      -2,
+      1,
+      0,
+      1,
+      -1,
+      2,
+      1,
+      1,
+      -2,
+      -1,
+      0,
+      -2,
+      2
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 28,
+    "source_to_rep": {
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H33",
+    "source_line": 335,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -6,
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      -2,
+      1,
+      -2,
+      -1,
+      -1,
+      1,
+      0,
+      1,
+      -2,
+      -1,
+      0,
+      -1,
+      3
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 28,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 11,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H34",
+    "source_line": 339,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -6,
+      -1,
+      -1,
+      -1,
+      1,
+      2,
+      -1,
+      2,
+      1,
+      -1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      -2,
+      -1,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      -2,
+      2
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 29,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 31,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H35",
+    "source_line": 343,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      2,
+      -2,
+      2,
+      -2,
+      -1,
+      1,
+      0,
+      2,
+      -1,
+      1,
+      1,
+      -2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 0,
+    "affine_rank_at_source_bound": null,
+    "status": "invalid_local_bound",
+    "orbit": null,
+    "source_to_rep": null
+  },
+  {
+    "family": "WZ_print",
+    "label": "H36",
+    "source_line": 348,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      1,
+      -2,
+      -1,
+      -1,
+      -1,
+      2,
+      -1,
+      -1,
+      -1,
+      -2,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      2,
+      -1,
+      2,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 34,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H37",
+    "source_line": 353,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      1,
+      -2,
+      -1,
+      -1,
+      -1,
+      3,
+      -2,
+      -1,
+      -2,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      1,
+      2
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 44,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 23,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H38",
+    "source_line": 357,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      -2,
+      -1,
+      -1,
+      -2,
+      -1,
+      -1,
+      0,
+      2,
+      -2,
+      0,
+      -1,
+      -1,
+      -2,
+      2,
+      2,
+      0,
+      -1,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 44,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 24,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H39",
+    "source_line": 361,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -6,
+      -2,
+      0,
+      -2,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      -2,
+      1,
+      -1,
+      1,
+      -2,
+      1,
+      -1,
+      1,
+      2,
+      0,
+      -1,
+      -1,
+      -1,
+      1,
+      2,
+      -1,
+      2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 32,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 32,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H40",
+    "source_line": 366,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -6,
+      0,
+      0,
+      -2,
+      -2,
+      0,
+      0,
+      -2,
+      0,
+      -2,
+      -1,
+      -1,
+      1,
+      1,
+      2,
+      -1,
+      2,
+      -1,
+      -2,
+      -1,
+      1,
+      1,
+      1,
+      -2,
+      -1,
+      2,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 34,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 15,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H41",
+    "source_line": 371,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      3,
+      4,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      2,
+      -2
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 48,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 17,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H42",
+    "source_line": 375,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      -2,
+      -1,
+      -1,
+      0,
+      -1,
+      2,
+      1,
+      0,
+      1,
+      3,
+      -1,
+      1,
+      -2,
+      0,
+      1,
+      3,
+      1,
+      -4,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 30,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 7,
+    "source_to_rep": {
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H43",
+    "source_line": 379,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      -2,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -2,
+      -1,
+      -1,
+      1,
+      2,
+      3,
+      -1,
+      -1,
+      4,
+      0,
+      -1,
+      1,
+      -1,
+      3,
+      0,
+      1,
+      -2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 32,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 20,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H44",
+    "source_line": 384,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      -2,
+      2,
+      -2,
+      -1,
+      -1,
+      -2,
+      -2,
+      -2,
+      0,
+      1,
+      -3,
+      -2,
+      1,
+      1,
+      2,
+      -2,
+      -2,
+      0,
+      3,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 14,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H45",
+    "source_line": 389,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      -2,
+      -3,
+      -2,
+      -1,
+      -2,
+      -2,
+      -2,
+      -1,
+      -2,
+      3,
+      -1,
+      2,
+      1,
+      2,
+      -2,
+      -2,
+      1,
+      -2,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 5,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_print",
+    "label": "H46",
+    "source_line": 394,
+    "source_bound": 16,
+    "coeff_xyz": [
+      -6,
+      0,
+      0,
+      -3,
+      -1,
+      -2,
+      -1,
+      -1,
+      2,
+      -3,
+      -2,
+      -1,
+      2,
+      3,
+      3,
+      1,
+      1,
+      -4,
+      -1,
+      2,
+      -1,
+      1,
+      -4,
+      1,
+      2,
+      -2,
+      -2
+    ],
+    "gcd": 1,
+    "local_max": 16,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 31,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 30,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H01",
+    "source_line": 339,
+    "source_bound": 4,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 22,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H02",
+    "source_line": 340,
+    "source_bound": 2,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 2,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 41,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H03",
+    "source_line": 341,
+    "source_bound": 2,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 2,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 40,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H04",
+    "source_line": 342,
+    "source_bound": 4,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      -2,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 2,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H05",
+    "source_line": 343,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -5,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      1,
+      -1,
+      1,
+      0,
+      0,
+      -1,
+      1,
+      -1,
+      1,
+      0,
+      1,
+      0,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 42,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 39,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H06",
+    "source_line": 344,
+    "source_bound": 4,
+    "coeff_xyz": [
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 9,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H07",
+    "source_line": 345,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -3,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 22,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H08",
+    "source_line": 346,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -2,
+      -1,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 37,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H09",
+    "source_line": 347,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -2,
+      -1,
+      -1,
+      2,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 19,
+    "source_to_rep": {
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H10",
+    "source_line": 348,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 9,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H11",
+    "source_line": 349,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      -2,
+      1,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 37,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H12",
+    "source_line": 350,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      -1,
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      -2,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 35,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H13",
+    "source_line": 351,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      -2,
+      1,
+      1,
+      0,
+      1,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 19,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H14",
+    "source_line": 352,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -2,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      1,
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 2,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H15",
+    "source_line": 353,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -2,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      -1,
+      -1,
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 36,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H16",
+    "source_line": 354,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      -1,
+      0,
+      -1,
+      2,
+      1,
+      0,
+      1,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 33,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H17",
+    "source_line": 355,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      -2,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      2
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 2,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H18",
+    "source_line": 356,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      -2,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 21,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H19",
+    "source_line": 357,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      -2,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 18,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H20",
+    "source_line": 358,
+    "source_bound": 6,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 6,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 26,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H21",
+    "source_line": 359,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      2,
+      -1,
+      0,
+      1,
+      1,
+      -1,
+      -1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 3,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H22",
+    "source_line": 360,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -4,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      -1,
+      2,
+      1,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      -1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 38,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 16,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H23",
+    "source_line": 361,
+    "source_bound": 6,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 6,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 38,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H24",
+    "source_line": 362,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -2,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      -1,
+      -1,
+      1,
+      2,
+      -1,
+      2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 34,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 13,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H25",
+    "source_line": 363,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -2,
+      2,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      1,
+      0,
+      -1,
+      2,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 34,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 10,
+    "source_to_rep": {
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H26",
+    "source_line": 364,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      2,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      2,
+      -2,
+      2,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 27,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H27",
+    "source_line": 365,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -3,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      -2,
+      1,
+      -1,
+      1,
+      -2,
+      1,
+      -1,
+      1,
+      2,
+      -1,
+      0,
+      -1,
+      0,
+      2,
+      0,
+      -1,
+      0,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 12,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H28",
+    "source_line": 366,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -2,
+      1,
+      0,
+      1,
+      3,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      2,
+      0,
+      2,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 38,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 25,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H29",
+    "source_line": 367,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -2,
+      3,
+      0,
+      1,
+      1,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      2,
+      2
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 38,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 8,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H30",
+    "source_line": 368,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      1,
+      -1,
+      -1,
+      0,
+      -2,
+      -2,
+      2,
+      -1,
+      -1,
+      -2,
+      -1,
+      1,
+      0,
+      2,
+      -1,
+      1,
+      1,
+      -2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 42,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 4,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H31",
+    "source_line": 369,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      -2,
+      -1,
+      1,
+      0,
+      1,
+      -2,
+      1,
+      0,
+      -3,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 38,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 6,
+    "source_to_rep": {
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H32",
+    "source_line": 370,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      -2,
+      -1,
+      0,
+      0,
+      -2,
+      1,
+      0,
+      1,
+      -1,
+      2,
+      1,
+      1,
+      -2,
+      -1,
+      0,
+      -2,
+      2
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 28,
+    "source_to_rep": {
+      "axes": [
+        2,
+        1,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H33",
+    "source_line": 371,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -6,
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      -2,
+      1,
+      -2,
+      -1,
+      -1,
+      1,
+      0,
+      1,
+      -2,
+      -1,
+      0,
+      -1,
+      3
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 28,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 11,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H34",
+    "source_line": 372,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -6,
+      -1,
+      -1,
+      -1,
+      1,
+      2,
+      -1,
+      2,
+      1,
+      -1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      -2,
+      -1,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      -2,
+      2
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 29,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 31,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H35",
+    "source_line": 373,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      2,
+      2,
+      2,
+      -2,
+      -1,
+      1,
+      0,
+      2,
+      -1,
+      1,
+      1,
+      -2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 42,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 29,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H36",
+    "source_line": 374,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      1,
+      -2,
+      -1,
+      -1,
+      -1,
+      2,
+      -1,
+      -1,
+      -1,
+      -2,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      2,
+      -1,
+      2,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 34,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H37",
+    "source_line": 375,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      1,
+      -2,
+      -1,
+      -1,
+      -1,
+      3,
+      -2,
+      -1,
+      -2,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      1,
+      2
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 44,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 23,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H38",
+    "source_line": 376,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -2,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      -2,
+      -1,
+      -1,
+      -2,
+      -1,
+      -1,
+      0,
+      2,
+      -2,
+      0,
+      -1,
+      -1,
+      -2,
+      2,
+      2,
+      0,
+      -1,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 44,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 24,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H39",
+    "source_line": 377,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -6,
+      -2,
+      0,
+      -2,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      -2,
+      1,
+      -1,
+      1,
+      -2,
+      1,
+      -1,
+      1,
+      2,
+      0,
+      -1,
+      -1,
+      -1,
+      1,
+      2,
+      -1,
+      2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 32,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 32,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H40",
+    "source_line": 378,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -6,
+      0,
+      0,
+      -2,
+      -2,
+      0,
+      0,
+      -2,
+      0,
+      -2,
+      -1,
+      -1,
+      1,
+      1,
+      2,
+      -1,
+      2,
+      -1,
+      -2,
+      -1,
+      1,
+      1,
+      1,
+      -2,
+      -1,
+      2,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 34,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 15,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H41",
+    "source_line": 379,
+    "source_bound": 8,
+    "coeff_xyz": [
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      1,
+      -1,
+      0,
+      -1,
+      -1,
+      3,
+      4,
+      0,
+      1,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      0,
+      2,
+      -2
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 48,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 17,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H42",
+    "source_line": 380,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      -2,
+      -1,
+      -1,
+      0,
+      -1,
+      2,
+      1,
+      0,
+      1,
+      3,
+      -1,
+      1,
+      -2,
+      0,
+      1,
+      3,
+      1,
+      -4,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 30,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 7,
+    "source_to_rep": {
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H43",
+    "source_line": 381,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      -2,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -2,
+      -1,
+      -1,
+      1,
+      2,
+      3,
+      -1,
+      -1,
+      4,
+      0,
+      -1,
+      1,
+      -1,
+      3,
+      0,
+      1,
+      -2,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 32,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 20,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H44",
+    "source_line": 382,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      -2,
+      2,
+      -2,
+      -1,
+      -1,
+      -2,
+      -2,
+      -2,
+      0,
+      1,
+      -3,
+      -2,
+      1,
+      1,
+      2,
+      -2,
+      -2,
+      0,
+      3,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 36,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 14,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H45",
+    "source_line": 383,
+    "source_bound": 12,
+    "coeff_xyz": [
+      -4,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      -2,
+      -3,
+      -2,
+      -1,
+      -2,
+      -2,
+      -2,
+      -1,
+      -2,
+      3,
+      -1,
+      2,
+      1,
+      2,
+      -2,
+      -2,
+      1,
+      -2,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 12,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 40,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 5,
+    "source_to_rep": {
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WZ_from_Sliwa",
+    "label": "H46",
+    "source_line": 384,
+    "source_bound": 16,
+    "coeff_xyz": [
+      -6,
+      0,
+      0,
+      -3,
+      -1,
+      -2,
+      -1,
+      -1,
+      2,
+      -3,
+      -2,
+      -1,
+      2,
+      3,
+      3,
+      1,
+      1,
+      -4,
+      -1,
+      2,
+      -1,
+      1,
+      -4,
+      1,
+      2,
+      -2,
+      -2
+    ],
+    "gcd": 1,
+    "local_max": 16,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 31,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 30,
+    "source_to_rep": {
+      "axes": [
+        2,
+        0,
+        1
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WBZ_coordinate",
+    "label": "E000",
+    "source_line": 135,
+    "source_bound": 1,
+    "coeff_xyz": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 1,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 1,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WBZ_print",
+    "label": "Eq18",
+    "source_line": 237,
+    "source_bound": 4,
+    "coeff_xyz": [
+      -3,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 22,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WBZ_print",
+    "label": "Eq20",
+    "source_line": 246,
+    "source_bound": 2,
+    "coeff_xyz": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 2,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 377,
+    "source_to_rep": {
+      "axes": [
+        0,
+        2,
+        1
+      ],
+      "settings": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WBZ_print",
+    "label": "Eq22",
+    "source_line": 254,
+    "source_bound": 2,
+    "coeff_xyz": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 2,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 377,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WBZ_print",
+    "label": "Eq24",
+    "source_line": 263,
+    "source_bound": 2,
+    "coeff_xyz": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 2,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 40,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WBZ_print",
+    "label": "Eq26",
+    "source_line": 273,
+    "source_bound": 2,
+    "coeff_xyz": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 2,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 41,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WBZ_print",
+    "label": "Eq28",
+    "source_line": 295,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      -1,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 6,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "saturated": 32,
+    "affine_rank_at_source_bound": 17,
+    "status": "invalid_local_bound",
+    "orbit": null,
+    "source_to_rep": null
+  },
+  {
+    "family": "WBZ_print",
+    "label": "Eq30",
+    "source_line": 308,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      -1,
+      -1,
+      1,
+      1,
+      0,
+      -1,
+      2,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 16,
+    "affine_rank_at_source_bound": 8,
+    "status": "invalid_local_bound",
+    "orbit": null,
+    "source_to_rep": null
+  },
+  {
+    "family": "WBZ_print",
+    "label": "Eq32",
+    "source_line": 320,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      2,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "saturated": 32,
+    "affine_rank_at_source_bound": 17,
+    "status": "invalid_local_bound",
+    "orbit": null,
+    "source_to_rep": null
+  },
+  {
+    "family": "WBZ_print",
+    "label": "Eq34",
+    "source_line": 332,
+    "source_bound": 4,
+    "coeff_xyz": [
+      2,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      -1,
+      2,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 2,
+    "source_to_rep": {
+      "axes": [
+        1,
+        2,
+        0
+      ],
+      "settings": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WBZ_factored",
+    "label": "Eq27",
+    "source_line": 282,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 9,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "WBBZ_2009",
+    "label": "Eq18",
+    "source_line": 190,
+    "source_bound": 4,
+    "coeff_xyz": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 4,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 9,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "CD_2009",
+    "label": "Eq5",
+    "source_line": 615,
+    "source_bound": 8,
+    "coeff_xyz": [
+      2,
+      -2,
+      0,
+      -2,
+      1,
+      1,
+      0,
+      1,
+      -1,
+      -2,
+      1,
+      1,
+      1,
+      4,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      -1,
+      1,
+      1,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "gcd": 1,
+    "local_max": 8,
+    "maximizing_signs": [
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 48,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 277,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "DVP_sup",
+    "label": "GHZ3_2",
+    "source_line": 11,
+    "source_bound": 2,
+    "coeff_xyz": [
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gcd": 1,
+    "local_max": 2,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 64,
+    "affine_rank_at_source_bound": 26,
+    "status": "matched",
+    "orbit": 41,
+    "source_to_rep": {
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "settings": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "output_signs": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    }
+  },
+  {
+    "family": "DVP_sup",
+    "label": "GHZ3_3",
+    "source_line": 17,
+    "source_bound": 36,
+    "coeff_xyz": [
+      6,
+      1,
+      -1,
+      1,
+      -1,
+      -6,
+      -1,
+      -6,
+      -1,
+      1,
+      -1,
+      -6,
+      -1,
+      -6,
+      -1,
+      -6,
+      -1,
+      1,
+      -1,
+      -6,
+      -1,
+      -6,
+      -1,
+      1,
+      -1,
+      1,
+      6
+    ],
+    "gcd": 1,
+    "local_max": 36,
+    "maximizing_signs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "saturated": 10,
+    "affine_rank_at_source_bound": 9,
+    "status": "valid_nonfacet",
+    "orbit": null,
+    "source_to_rep": null
+  }
+]
