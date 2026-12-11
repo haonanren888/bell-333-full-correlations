@@ -30,6 +30,8 @@ python3 -I -B checks/quantum/negative_controls.py
 
 The first command checks ranks, symmetry classes and orbit sizes. The full adjacency closure has its own [C verifier](checks/classical/verify.c). See the [classical instructions](checks/classical/README.md) for the full run and the shorter single-orbit check. The [quantum notes](data/quantum/README.md) specify the measurement convention, the certificate identities and how rounding enters the numerical table.
 
+A separate [exact replay for the fixed Mermin facet](checks/classical/mermin-neighborhood/) regenerates its 64 vertices and enumerates all 135,678 ridges without reading the catalogue. The resulting masks match the catalogue-derived neighborhood one for one. This checks one facet, not the global catalogue.
+
 ## Contributions and citation
 
 haonanren directed the project and made research and publication decisions. AI assistants developed code, ran calculations and cross-checks, and helped draft the report and documentation. AI assistants are not listed as authors. This release is a public technical report with companion data and code. It has not undergone journal peer review.
